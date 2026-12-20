@@ -1,22 +1,22 @@
 {
   "version": "2.0",
   "date": "2026-12-18",
-  "archiveSha256": "813cce4e4b5e678539666840aee137133259e00bdfaf505384bd226846f1947e",
+  "archiveSha256": "3ceb6293d31ff27d04f17daa49657f5f4b0bd583deca6151b5ff7e098d1c0922",
   "parts": [
     {
       "name": "release-2.0.zip.part000",
       "bytes": 18874368,
-      "sha256": "2acf420431737c725f1ed5b5762af6d93f9907df920cdca2549d2f4297e9c76d"
+      "sha256": "ec42e0b3be2506abbb7dd89b5f7fd81ca8733075c484f848c38f2535d62483f2"
     },
     {
       "name": "release-2.0.zip.part001",
       "bytes": 18874368,
-      "sha256": "82b32734194d4bc2f1c38b5afbb36bb966808d42a757d4021054bab5a766b72c"
+      "sha256": "f977783929c11d93b3fd2cae79af9f9d06b9f264cb34822136f7686f551da312"
     },
     {
       "name": "release-2.0.zip.part002",
-      "bytes": 11927680,
-      "sha256": "865d3c085bd1c1082ebdccf90416a600a79aa566095e53148718fefc65e17357"
+      "bytes": 11927712,
+      "sha256": "8dc2d5dbf31cd5d75275f75a8fb943360d474f3d02a28a770e7b5bcc6b651067"
     }
   ],
   "files": {
@@ -28,9 +28,9 @@
       "bytes": 490,
       "sha256": "19cd82a2b5f8a2a137b40bec16d23606acba2a82f104996caeb71a484224d4e1"
     },
-    "assets/app-0379ee3faf097ec1ef9b6b2e.js": {
-      "bytes": 225592,
-      "sha256": "0379ee3faf097ec1ef9b6b2ec3e9610ac3f9066f899b42ac0e97f8393ab78f71"
+    "assets/app-21d66988b1e08da933e38639.js": {
+      "bytes": 225697,
+      "sha256": "21d66988b1e08da933e3863993e59b5e8e42ff09501edab007f05011d226104d"
     },
     "assets/catalog-3d0b106b60609fa180965dc2.json": {
       "bytes": 10066230,
@@ -9228,9 +9228,9 @@
       "bytes": 6580,
       "sha256": "ffe07db2c8a21b0f6e881a3f5629392bdeddc2c5c94afc668d1b7b99e6714b81"
     },
-    "assets/loader-4c33e2800dc8d923e905bc28.js": {
+    "assets/loader-755891b45030af36f9337df5.js": {
       "bytes": 2886,
-      "sha256": "4c33e2800dc8d923e905bc282c99789c3491c3d619ac75f8c9fe1df03c72023d"
+      "sha256": "755891b45030af36f9337df50bc43bbf0a5fb68b5ac2b5da32a82b60c500ef6a"
     },
     "assets/style-f21033b00cdf84a2d1518cf2.css": {
       "bytes": 137354,
@@ -9238,7 +9238,7 @@
     },
     "index.html": {
       "bytes": 1401,
-      "sha256": "fd9ebd21b885e43c7a91eaf7870e22ff7d734160dc3894323ba2b257108417b9"
+      "sha256": "bed79438207b5533b135cda484a65521e7353af01e744fe9a8e7506d4f7280cc"
     },
     "release.json": {
       "bytes": 57,
