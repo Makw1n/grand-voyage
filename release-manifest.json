@@ -1,22 +1,22 @@
 {
   "version": "2.0",
   "date": "2026-12-29",
-  "archiveSha256": "566305a66629d9a15876bea980a1485b7b75d0a173a5e5ea4b6aff75e260bb4d",
+  "archiveSha256": "ae34b0153c83d257f08663162263225abad0b3371f84869167e5868892abb025",
   "parts": [
     {
       "name": "release-2.0.zip.part000",
       "bytes": 18874368,
-      "sha256": "615d869ee8842a257de0aff21a57fc0899f4f82f51ea1132ad41aa9a62f356cf"
+      "sha256": "8ac79ccf7235879fe762955fe9e4cf12953f44c5a528bb935255eb0fb9801c52"
     },
     {
       "name": "release-2.0.zip.part001",
       "bytes": 18874368,
-      "sha256": "36c40c63e474e43fbaec31e88e93fa8d6498e70903c8b3b1debd88a12c9b41c7"
+      "sha256": "195d21c10847082c6076da9ca3c51b7dc8b0a39d29fafd7438fca19cbc77a51c"
     },
     {
       "name": "release-2.0.zip.part002",
-      "bytes": 12276929,
-      "sha256": "bc68256b101f706bf224f7c893188915bb7a40a5b467f4e3482685fdf973d219"
+      "bytes": 12276918,
+      "sha256": "e50569b7c77632e6567424f7faa3997c829d5c17e20bbf70495f62a498e60ddf"
     }
   ],
   "files": {
@@ -32,9 +32,9 @@
       "bytes": 225765,
       "sha256": "5e01e4bd92698010d6c9e7849820f6c107f3e47b517aa1379194d0d477317dcf"
     },
-    "assets/catalog-d2100defed41b00e930203e1.json": {
-      "bytes": 10082137,
-      "sha256": "d2100defed41b00e930203e1e32ce2127869275c3127c8b681ba2f9e100158ef"
+    "assets/catalog-84fef5055845ddaf0e7420ac.json": {
+      "bytes": 10082086,
+      "sha256": "84fef5055845ddaf0e7420acd6c28a20607710479781ecbab108a4900cd8e29c"
     },
     "assets/images/000a387918cae362e7c20d238f54c70569ac3bc124b45b4fa2bb21f797e45d0e.webp": {
       "bytes": 5722,
@@ -9240,9 +9240,9 @@
       "bytes": 6580,
       "sha256": "ffe07db2c8a21b0f6e881a3f5629392bdeddc2c5c94afc668d1b7b99e6714b81"
     },
-    "assets/loader-e259b7bccb995708b55c7762.js": {
+    "assets/loader-d8e992aa89deabe6a6bb3e15.js": {
       "bytes": 2886,
-      "sha256": "e259b7bccb995708b55c776243de9ca66bb859877a1c3ec0bbbdd97055a2c386"
+      "sha256": "d8e992aa89deabe6a6bb3e15a0266ead9a49be07e2c5752cd65cb239aab58524"
     },
     "assets/style-f21033b00cdf84a2d1518cf2.css": {
       "bytes": 137354,
@@ -9250,7 +9250,7 @@
     },
     "index.html": {
       "bytes": 1401,
-      "sha256": "17007b2d084038b20cb4e0893e735609169cbc2011d8e7f4771f75b26ddb2378"
+      "sha256": "00b2eef081e9c88e14b2e87cad9977b9621119dde4ac6e0d571e28795d64e933"
     },
     "release.json": {
       "bytes": 57,
